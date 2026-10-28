@@ -200,3 +200,5 @@ class TestPaxos(Tester):
             retries = retries + w.retries
 
         assert (value == threads * iterations) and (errors == 0), "value={}, errors={}, retries={}".format(value, errors, retries)
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=paxos_test.py

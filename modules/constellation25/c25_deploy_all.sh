@@ -31,3 +31,5 @@ python3 "$AGENTS_SCRIPT" 2>&1 | tee "$LOG_DIR/deploy_$TIMESTAMP.log"
 echo ""
 echo "✓ Deployment complete. Check logs:"
 echo "  $LOG_DIR/deploy_$TIMESTAMP.log"
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=c25_deploy_all.sh

@@ -10,3 +10,5 @@ determinism. This makes it possible to test systems which depend on UUIDs but wh
 This is strictly for testing use. Breaking the universally-unique properties of UUIDs in production systems is a bad
 idea. Yet, in testing, this determinism is quite useful.
 
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=funcref_datetime.md

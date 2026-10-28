@@ -81,3 +81,5 @@ The result that it provides is an instance of
 io.nosqlbench.extensions.optimizers.MVResult, which provides
 `.getVarArray()`, `.getVarMap()`, and a useful `.toString()` method.
 
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=optimo.md

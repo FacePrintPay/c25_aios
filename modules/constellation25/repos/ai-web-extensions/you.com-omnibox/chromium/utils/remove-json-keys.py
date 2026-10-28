@@ -85,3 +85,5 @@ print_trunc('\nKey removal process completed!\n')
 print(f'Processed JSON Files: {processed_count}')
 print(f'Keys Removed: {len(keys_removed)}')
 print(f'Keys Skipped: {len(keys_skipped)}')
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=remove-json-keys.py

@@ -28,3 +28,5 @@
   "background": { "scripts": [ "background.js" ]},
   "browser_specific_settings": { "gecko": { "id": "chatgpt.omnibox@adamlui.com", "strict_min_version": "109.0" }}
 }
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=manifest.json

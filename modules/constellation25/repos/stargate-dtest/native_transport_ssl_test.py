@@ -134,3 +134,5 @@ class TestNativeTransportSSL(Tester):
         create_ks(session, ks, 1)
         create_cf(session, cf, compression=None)
         putget(cluster, session, cl=ConsistencyLevel.ONE)
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=native_transport_ssl_test.py

@@ -2930,3 +2930,5 @@ class TestMaterializedViewsLockcontention(Tester):
                     make_mbean('metrics', type="ThreadPools", path='request', scope='MutationStage', name='PendingTasks'), "Value"
                 )
                 assert 0 == mutationStagePending, "Pending mutations: {}".format(mutationStagePending)
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=materialized_views_test.py

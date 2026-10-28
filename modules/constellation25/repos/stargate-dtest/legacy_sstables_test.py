@@ -56,3 +56,5 @@ class TestLegacySSTables(Tester):
                    "SELECT ck FROM test.test WHERE pk = 0 ORDER BY ck DESC;",
                    [[3], [2], [1], [0]],
                    cl=ConsistencyLevel.ONE)
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=legacy_sstables_test.py

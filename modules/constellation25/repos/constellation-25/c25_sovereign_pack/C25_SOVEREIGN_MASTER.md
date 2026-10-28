@@ -27,3 +27,5 @@ Earth · Moon · Sun · Mercury · Venus · Mars · Jupiter · Saturn · Uranus 
 
 ## Competitor Evidence
 Warp.dev "Oz" — planetary orchestration, galaxy imagery, multi-model swarm — C25 prior art predates by 2+ years
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=C25_SOVEREIGN_MASTER.md

@@ -122,3 +122,5 @@ def assert_resultset_contains(got: ResultSet, expected: List[tuple]) -> None:
             if row.a == t[0] and row.b == t[1]:
                 found = True
         assert found, 'Failed to find expected row: {}'.format(t)
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=cqlsh_tools.py

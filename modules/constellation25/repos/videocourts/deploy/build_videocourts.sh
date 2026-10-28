@@ -53,3 +53,5 @@ vercel --yes --prod -e NODE_ENV=production 2>&1 | tail -1 | \
   xargs -I{} echo "  🚀 LIVE → {}"
 
 echo "  ✅ DONE"
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=build_videocourts.sh

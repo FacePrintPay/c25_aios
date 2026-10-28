@@ -258,3 +258,5 @@ class TestDeprecatedRepairNotifications(Tester):
         # Check for error and stacktrace in nodetool output
         assert nodetool_stderr.find("error") > -1, "Legacy nodetool didn't print an error message for the failed repair"
         assert nodetool_stderr.find("-- StackTrace --") > -1, "Legacy nodetool didn't print a stack trace for the failed repair"
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=deprecated_repair_test.py

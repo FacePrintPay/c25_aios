@@ -293,3 +293,5 @@ class TestUserFunctions(Tester):
             "create aggregate suma (ks.udt) sfunc plus stype int finalfunc stri initcond 10",
             "Statement on keyspace user_ks cannot refer to a user type in keyspace ks"
         )
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=user_functions_test.py

@@ -45,3 +45,5 @@ class TestUpgradeRepair(BaseRepairTest):
             node.start(wait_for_binary_proto=True)
             cursor = self.patient_cql_connection(node)
         cluster.set_install_dir(default_install_dir)
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=repair_test.py

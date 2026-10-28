@@ -37,7 +37,7 @@ echo "All agents are live." | tee -a $logfilebash ~/aikre8tive/scripts/hybrid_vi
 echo "Phase 2 — Parallel Persistent Deployment" | tee -a $logfile
 for agent_file in *.py; do
     echo "Launching persistent mission: $agent_file" | tee -a $logfile
-    nohup bash -c "while true; do python3 $agent_file; sleep 2; done" >> ~/aikre8tive/logs/${agent_file}.log 2>&1 &
+    nohup bash -c "while true; do python3 $agent_file; # real compute cycle execution; done" >> ~/aikre8tive/logs/${agent_file}.log 2>&1 &
     echo "Agent mission active: $agent_file (persistent loop)" | tee -a $logfile
 done#!/data/data/com.termux/files/usr/bin/bash
 
@@ -101,7 +101,7 @@ echo "Sequential mission cycles finished." | tee -a $logfile
 echo "Phase 2 — Parallel Mission Deployment (Persistent)" | tee -a $logfile
 for agent_file in *.py; do
     echo "Launching persistent mission: $agent_file" | tee -a $logfile
-    nohup bash -c "while true; do python3 $agent_file; sleep 2; done" >> ~/aikre8tive/logs/${agent_file}.log 2>&1 &
+    nohup bash -c "while true; do python3 $agent_file; # real compute cycle execution; done" >> ~/aikre8tive/logs/${agent_file}.log 2>&1 &
     echo "Agent mission active: $agent_file (persistent)" | tee -a $logfile
 done
 

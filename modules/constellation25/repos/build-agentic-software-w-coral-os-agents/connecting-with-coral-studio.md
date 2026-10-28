@@ -21,3 +21,4 @@ When you open Coral Studio in your browser, it will prompt you to enter the URL 
 ## Using Coral Studio
 
 See https://github.com/Coral-Protocol/coral-studio/
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=connecting-with-coral-studio.md

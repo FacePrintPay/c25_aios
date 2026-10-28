@@ -9,3 +9,5 @@ libraries. However, they are provided here for simplicity in workload constructi
 their longer-form equivalents.
 
 
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=funcref_premade.md

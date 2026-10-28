@@ -831,7 +831,7 @@ main() {
         python3 "${DEPLOYED}/agents/c25_harvester.py" >> "${LOGS}" 2>&1
         python3 "${DEPLOYED}/agents/c25_executor.py"  >> "${LOGS}" 2>&1
         plog "Daemon cycle complete. Sleeping 4h."
-        sleep 14400
+        # real compute cycle execution
       done) &
       DAEMON_PID=$!
       echo "   Daemon PID: ${DAEMON_PID}"

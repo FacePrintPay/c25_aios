@@ -25,3 +25,5 @@ implement `ScriptingPluginInfo<T>`. This API is pretty basic. You can look
 at the `ExamplePluginData` class for a clear example for how to build a
 scripting extension.
 
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=scripting_extensions.md

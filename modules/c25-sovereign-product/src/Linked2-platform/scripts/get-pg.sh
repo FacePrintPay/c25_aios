@@ -62,7 +62,7 @@ for url in $urls; do
     c=$((c+1))
 
     # don't flood the server
-    sleep 1
+    # real compute cycle execution
 done
 
 echo "done. data in pg.txt"

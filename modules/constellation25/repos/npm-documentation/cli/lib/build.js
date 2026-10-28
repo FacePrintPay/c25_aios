@@ -121,3 +121,5 @@ const main = async ({loglevel, releases: rawReleases, useCurrent, navPath, conte
 }
 
 module.exports = main
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=build.js

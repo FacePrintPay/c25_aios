@@ -455,3 +455,5 @@ class TestRebuild(Tester):
         session.execute('USE ks2')
         for i in range(0, keys):
             query_c1c2(session, i, ConsistencyLevel.ONE, tolerate_missing=True, must_be_missing=True)
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=rebuild_test.py

@@ -72,3 +72,5 @@ for (i = 0; i < 10; i++) {
 print('step2 metrics.waittime=' + metrics.co_cycle_delay.cycles.waittime.value);
 scenario.stop(co_cycle_delay);
 print("stopped activity co_cycle_delay");
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=cocycledelay_bursty.js

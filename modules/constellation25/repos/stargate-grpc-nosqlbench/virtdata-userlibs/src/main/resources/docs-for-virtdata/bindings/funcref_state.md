@@ -383,3 +383,5 @@ Reads a long variable from the thread local variable map, hashes and scales it t
 - java.lang.Object -> UnsetOrPass(double: ratio, java.lang.String: varname) -> java.lang.Object
 
 
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=funcref_state.md

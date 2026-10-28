@@ -98,3 +98,5 @@ class TestBootstrapConsistency(Tester):
 
         for n in range(30, 1000):
             query_c1c2(n3session, n, ConsistencyLevel.ALL)
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=consistent_bootstrap_test.py

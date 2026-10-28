@@ -11,3 +11,5 @@ If the vulnerability you have found is [in scope for the GitHub Bug Bounty Progr
 **Please do not report security vulnerabilities through public GitHub issues, discussions, or pull requests.**
 
 Thanks for helping make GitHub safe for everyone.
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=SECURITY.md

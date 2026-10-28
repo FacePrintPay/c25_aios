@@ -46,3 +46,5 @@ Contains all the places available in the 2016 US cencus gazatteer:
 - AWATER_SQMI - Water Area (square miles) - Created for statistical purposes only
 - INTPTLAT - Latitude (decimal degrees) First character is blank or "-" denoting North or South latitude respectively
 - INTPTLONG - Longitude (decimal degrees) First character is blank or "-" denoting East or West longitude respectively
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

@@ -900,3 +900,5 @@ for pair in build_upgrade_pairs():
         protocol_version=pair.starting_meta.max_proto_v,
         bootstrap_test=True
     )
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=upgrade_through_versions_test.py

@@ -22,3 +22,5 @@ _good_ driver.
   operations.
 - [NBErrors](nberrors_api.md) - Uniform error handling - A modular and
   configurable error handler which new drivers should use by default.
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

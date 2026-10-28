@@ -20,3 +20,5 @@ print('blockingactivity1 finished');
 print('running blockingactivity2');
 scenario.run(10000,activitydef2);
 print('blockingactivity2 finished');
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=blockingrun.js

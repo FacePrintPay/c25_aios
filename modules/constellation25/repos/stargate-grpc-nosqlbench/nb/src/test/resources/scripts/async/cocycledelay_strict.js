@@ -43,3 +43,4 @@ for(i=0;i<5;i++) {
 //scenario.awaitActivity("co_cycle_delay");
 print('step2 cycles.waittime=' + metrics.co_cycle_delay.cycles.waittime.value);
 print("awaited activity");
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=cocycledelay_strict.js

@@ -111,3 +111,5 @@ class TestClientNetworkStopStart(Tester):
         self._assert_startup(cluster)
         node = cluster.nodelist()[0]
         self._assert_client_enable(node)
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=client_network_stop_start_test.py

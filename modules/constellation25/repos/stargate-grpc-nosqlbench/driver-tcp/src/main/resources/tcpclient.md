@@ -55,3 +55,5 @@ Run a stdout activity named 'stdout-test', with definitions from activities/stdo
 ## Statement Format
 
 Refer to the help for the stdout driver for details.
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=tcpclient.md

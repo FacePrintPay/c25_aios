@@ -295,3 +295,5 @@ ChatGPT 自動更新 は、[ScriptCat](https://docs.scriptcat.org)、[Violentmon
   
 <a href="https://github.com/adamlui/userscripts">**その他のユーザースクリプト**</a> /
 <a href="#日本語--english--简体中文">トップに戻る ↑</a>
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

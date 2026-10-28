@@ -43,3 +43,5 @@ You can find the [latest version with Maven central search](https://search.maven
 
 - Docker -We have a docker build in the works. Stay tuned for the details.
 - Github artifacts - We are planning to add this as another channel. Stay tuned.
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=DOWNLOADS.md

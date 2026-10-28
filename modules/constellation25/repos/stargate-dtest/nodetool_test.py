@@ -478,3 +478,5 @@ class TestNodetool(Tester):
             if re.match('.*Instances.*Bytes.*Type.*', line):
                 hasPattern = True
         assert hasPattern == True, "Expected 'SJK hh' output"
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=nodetool_test.py

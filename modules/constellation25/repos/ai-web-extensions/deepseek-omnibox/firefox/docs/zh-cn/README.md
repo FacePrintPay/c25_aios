@@ -72,3 +72,5 @@
 <a href="https://github.com/adamlui/deepseek-omnibox/issues">获取支持</a> /
 <a href="https://github.com/adamlui">联系作者</a> /
 <a href="https://aiwebextensions.com">更多 AI 网络扩展</a>
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

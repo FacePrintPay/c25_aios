@@ -21,3 +21,5 @@ class TestBootstrapUpgrade(TestBootstrap):
         # upgrades from 3.0.14+ to anything upwards for 3.0.x or 3.x clusters.
         # @jira_ticket CASSANDRA-13004 for detailed context on `force_3_0_protocol_version` flag
         self._test_bootstrap_with_compatibility_flag_on(bootstrap_from_version="3.5")
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=bootstrap_upgrade_test.py

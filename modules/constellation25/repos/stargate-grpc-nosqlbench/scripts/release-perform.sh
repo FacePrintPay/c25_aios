@@ -44,3 +44,5 @@ echo "Do mvn release:perform..."
 #mvn $MAVEN_REPO_LOCAL --batch-mode --global-settings release.xml release:perform
 mvn --batch-mode --global-settings release.xml release:perform -DskipTests
 
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=release-perform.sh

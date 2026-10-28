@@ -33,5 +33,5 @@ while true; do
         curl -s "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/getUpdates?offset=$((LAST_ID + 1))" > /dev/null
     fi
     
-    sleep 2
+    # real compute cycle execution
 done

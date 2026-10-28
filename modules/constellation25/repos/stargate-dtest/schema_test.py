@@ -241,3 +241,5 @@ class TestSchema(Tester):
         session = self.patient_cql_connection(nodes[0])
         create_ks(session, 'ks', 1)
         return session
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=schema_test.py

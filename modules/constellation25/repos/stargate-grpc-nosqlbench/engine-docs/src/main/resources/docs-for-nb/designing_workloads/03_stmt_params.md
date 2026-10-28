@@ -26,3 +26,5 @@ params:
 
 As with statements, it is up to each activity type to interpret params in a useful way.
 
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=03_stmt_params.md

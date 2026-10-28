@@ -83,3 +83,4 @@
     "projectManager.configuration.confirmSwitchOnActiveWindow.description": "Řídí, zda má rozšíření žádat o potvrzení při otevírání projektů v aktivním okně.",
     "projectManager.configuration.tags.description": "Označuje seznam značek, které můžete použít k uspořádání projektů"
 }
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=package.nls.cs.json

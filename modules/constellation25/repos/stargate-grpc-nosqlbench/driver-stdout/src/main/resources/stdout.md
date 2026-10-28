@@ -86,3 +86,5 @@ would create an automatic string template like this:
      - "{one},{two}\n"
 
 The auto-generation behavior is forced when the format parameter is supplied.
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=stdout.md

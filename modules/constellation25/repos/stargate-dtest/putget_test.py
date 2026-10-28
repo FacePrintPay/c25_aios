@@ -291,3 +291,5 @@ class ThriftConnection(object):
             value = col.value
             assert value == 'val_0'
         return self
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=putget_test.py

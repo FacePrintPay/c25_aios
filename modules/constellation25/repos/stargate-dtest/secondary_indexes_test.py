@@ -1259,3 +1259,5 @@ class TestPreJoinCallback(Tester):
             assert node2.grep_log('Executing pre-join post-bootstrap tasks')
 
         self._base_test(write_survey_and_join)
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=secondary_indexes_test.py

@@ -414,3 +414,5 @@ ChatGPT 宽屏模式 与以下浏览器兼容:
 
 <a href="https://github.com/adamlui/chatgpt-addons">**更多 ChatGPT 插件**</a> /
 <a href="#top">回到顶部 ↑</a>
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

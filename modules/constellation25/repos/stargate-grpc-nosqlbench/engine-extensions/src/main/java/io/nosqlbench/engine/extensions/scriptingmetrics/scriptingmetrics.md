@@ -13,3 +13,4 @@ mygauge.update(5.3);
 ~~~
 
 Any such metric will be available in the runtime as a standard metric. For now, only gauges are supported, but others may be added as needed.
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=scriptingmetrics.md

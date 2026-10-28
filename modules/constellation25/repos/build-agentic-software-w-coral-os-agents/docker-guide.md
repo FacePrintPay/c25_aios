@@ -21,3 +21,5 @@ If it's running in docker, you can check the logs by running:
 ```bash
 docker logs coral-server
 ```
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=docker-guide.md

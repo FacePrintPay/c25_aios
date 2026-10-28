@@ -24,3 +24,5 @@ var result = optimo.optimize();
 print("optimized result was " + result);
 print("map of result was " + result.getMap());
 
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=optimo.js

@@ -80,3 +80,5 @@ class TestSchemaChanges(Tester):
             logger.debug("Checking node2 for warning in log")
             pattern = r".*Got .* command for nonexistent table test_upgrades.foo.*"
             node2.watch_log_for(pattern, timeout=10)
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=mixed_version_test.py

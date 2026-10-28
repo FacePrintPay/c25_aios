@@ -255,3 +255,5 @@ def build_upgrade_pairs():
             )
 
     return valid_upgrade_pairs
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=upgrade_manifest.py

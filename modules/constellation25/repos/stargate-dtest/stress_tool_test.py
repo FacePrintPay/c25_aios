@@ -70,3 +70,5 @@ class TestStressWrite(Tester):
         node.stress(['write', 'err<0.9', 'n>1', '-rate', 'threads=1'])
         out, err, _ = node.run_cqlsh('describe table keyspace1.standard1')
         assert 'standard1' in out
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=stress_tool_test.py

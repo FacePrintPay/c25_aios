@@ -17,3 +17,5 @@ use within the transaction inserts, you must ensure that each account binding is
 
 
 
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=funcref_state.md

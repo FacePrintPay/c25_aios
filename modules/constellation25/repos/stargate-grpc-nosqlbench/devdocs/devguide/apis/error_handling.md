@@ -105,3 +105,5 @@ handling semantics need to be dealt with on a driver-specific level.
 
 
 ## Scripting Errors
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=error_handling.md

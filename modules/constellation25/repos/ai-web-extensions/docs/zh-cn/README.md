@@ -640,3 +640,5 @@
 [讨论](https://github.com/adamlui/ai-web-extensions/discussions) /
 [联系作者](https://github.com/adamlui) /
 <a href="#top">回到顶部 ↑</a>
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

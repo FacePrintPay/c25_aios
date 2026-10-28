@@ -97,3 +97,5 @@ NoSQLBench can definitely do that. It is what it was built for. For multiple var
 Getting down to the details of what you mean by "variation" might be a quick conversation, but it could also be in-depth depending on your requirements. For simple cases, just throwing a Hash() into the front will cause the data to be randomized. You can also consider the Shuffle(...) functions with different bank numbers.
 
 The feature mentioned above for pre-hashing will be the easiest way to do this once it is implemented.
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=multiple_clients.md

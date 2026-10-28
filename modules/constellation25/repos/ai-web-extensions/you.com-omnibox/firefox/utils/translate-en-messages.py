@@ -147,3 +147,5 @@ for data in lang_data:
         status = list_name.split('langs_')[-1].replace('_', ' ')
         print(f'Languages {status}: {len(data)}\n')  # print tally
         print('[ ' + ', '.join(data) + ' ]\n')  # list languages
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=translate-en-messages.py

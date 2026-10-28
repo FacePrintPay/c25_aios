@@ -174,3 +174,5 @@ class TestCompression(TestHelper):
         assert 'org.apache.cassandra.io.compress.SnappyCompressor' == meta.options['compression']['class']
         assert '256' == meta.options['compression']['chunk_length_in_kb']
         assert_crc_check_chance_equal(session, "start_disabled_compression_table", 0.25)
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=compression_test.py

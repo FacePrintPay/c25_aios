@@ -19,3 +19,5 @@
   "vi": { "isoOrNamePattern": "^vi[eệ]?t?(namese)?$" },
   "zh-CHS": { "isoOrNamePattern": "^(chi(nese)?|zh|中[国國])" }
 }
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=sogou-tts-lang-codes.json

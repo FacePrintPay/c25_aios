@@ -89,3 +89,5 @@ For the key and value functions provided to a Map function, they are taken as ev
  the size of the _key_ functions provided. The same is true for the value functions. For example,
  a call to `MapSized(3,f(...),g(...),h(...))` will use `f(...)` and `g(...)` for the first key and value,
  but from that point forward will use `h(...)` for all keys and `g(...)` for all values.
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=funcref_collections.md

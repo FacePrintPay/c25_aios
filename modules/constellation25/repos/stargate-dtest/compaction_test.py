@@ -584,3 +584,5 @@ def get_random_word(wordLen, population=string.ascii_letters + string.digits):
 
 def stress_write(node, keycount=100000):
     node.stress(['write', 'n={keycount}'.format(keycount=keycount)])
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=compaction_test.py

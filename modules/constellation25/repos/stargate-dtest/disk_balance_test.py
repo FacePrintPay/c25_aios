@@ -363,3 +363,5 @@ class TestDiskBalance(Tester):
             logger.debug("Checking that compaction strategy sstable # ({}) is equal to actual # ({})".format(cs_count, sstable_count))
             assert sstable_count == cs_count
             assert not node.grep_log("is already present on leveled manifest")
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=disk_balance_test.py

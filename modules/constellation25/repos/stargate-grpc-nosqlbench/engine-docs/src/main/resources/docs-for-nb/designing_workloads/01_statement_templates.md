@@ -53,3 +53,5 @@ statements:
 Actually, every statement in a YAML has a name. If you don't provide one, then a name is auto-generated for the
 statement based on its position in the YAML file.
 
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=01_statement_templates.md

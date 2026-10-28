@@ -18,3 +18,5 @@
 - d9ce7b27 Bump jetty-server from 11.0.1 to 11.0.3 in /docsys
 - b2ff3653 Merge pull request #337 from XN137/unify-antlr4-version
 - 9e1dd21f unify antlr4 version via property
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=RELEASENOTES.md

@@ -63,3 +63,5 @@ As you learn to build operational views of systems, be sure to tailor them to th
 
 
 
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=vantage_points.md

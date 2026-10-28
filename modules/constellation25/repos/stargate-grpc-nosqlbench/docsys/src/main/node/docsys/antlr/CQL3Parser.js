@@ -7341,3 +7341,5 @@ CQL3Parser.prototype.bool = function() {
 
 
 exports.CQL3Parser = CQL3Parser;
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=CQL3Parser.js

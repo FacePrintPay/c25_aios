@@ -100,3 +100,5 @@ class TestWideRows(Tester):
                                                                    name2="val" + values2fetch[1],
                                                                    name3="val" + values2fetch[2])))
             assert_length_equal(rows, expected_rows)
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=wide_rows_test.py

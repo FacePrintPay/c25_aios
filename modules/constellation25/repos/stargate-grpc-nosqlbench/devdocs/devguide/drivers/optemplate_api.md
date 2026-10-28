@@ -166,3 +166,5 @@ Mapping Logic_ box describe a generalized approach that can be used for
 each driver.
 
 ![Mapping And Binding](optemplates.png)
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=optemplate_api.md

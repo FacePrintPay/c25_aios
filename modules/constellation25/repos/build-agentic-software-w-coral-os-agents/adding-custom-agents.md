@@ -36,3 +36,4 @@ To add your own agent, edit the application.yml file in src/main/resources and a
         - name: "LINKUP_API_KEY"
           from: "LINKUP_API_KEY"
 ```
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=adding-custom-agents.md

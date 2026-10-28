@@ -19,3 +19,4 @@ export function registerOpenSettings() {
     Container.context.subscriptions.push(commands.registerCommand("projectManager.openSettings#sideBarAny", () => openSettings("any")));
     Container.context.subscriptions.push(commands.registerCommand("projectManager.openSettings#sideBarMercurial", () => openSettings("hg")));
 }
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=openSettings.ts

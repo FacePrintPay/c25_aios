@@ -793,3 +793,5 @@ class TestUserTypes(Tester):
             "CREATE TABLE t (id int PRIMARY KEY, v frozen<user_types.udt>)",
             "Statement on keyspace user_ks cannot refer to a user type in keyspace user_types"
         )
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=user_types_test.py

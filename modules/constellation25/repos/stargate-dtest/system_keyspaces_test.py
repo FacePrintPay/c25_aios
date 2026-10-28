@@ -123,3 +123,5 @@ class TestSystemKeyspaces(Tester):
         assert_exception(session, 'DROP TABLE system_auth.roles;', expected=Unauthorized)
         assert_exception(session, 'DROP TABLE system_distributed.repair_history;', expected=Unauthorized)
         assert_exception(session, 'DROP TABLE system_traces.sessions;', expected=Unauthorized)
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=system_keyspaces_test.py

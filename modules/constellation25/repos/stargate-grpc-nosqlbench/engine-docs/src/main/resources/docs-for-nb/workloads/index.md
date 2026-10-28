@@ -61,3 +61,5 @@ If you want to add your own workload to NoSQLBench, or request a specific type o
 [Request a workload](https://github.com/nosqlbench/nosqlbench/issues) or
 [Submit a pull request](https://github.com/nosqlbench/nosqlbench/pulls).
 
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=index.md

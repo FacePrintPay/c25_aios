@@ -372,3 +372,5 @@ def assert_lists_of_dicts_equal(list1, list2):
         for key, value in adict.items():
             assert key in bdict
             assert bdict[key] == value
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=assertions.py

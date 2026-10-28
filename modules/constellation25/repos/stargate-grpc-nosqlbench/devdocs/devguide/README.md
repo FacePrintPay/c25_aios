@@ -56,3 +56,5 @@ sufficient documenation here and in Javadoc to explain their usage.
 - [NBIO - File and System IO](nbio_api.md) - A standard way to get files
   and other resources from a running NB process.
 
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

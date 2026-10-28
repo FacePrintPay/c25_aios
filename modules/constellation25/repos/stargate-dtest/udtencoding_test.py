@@ -40,3 +40,5 @@ class TestUDTEncoding(Tester):
         # try modifying a type within the collection - see if will be encoded to a udt (should return error)
         assert_invalid(session, "INSERT INTO user_profiles(login, addresses) VALUES ('fsmith', { 'home': {city: 'San Fransisco', zip: '94110' }});",
                        "Invalid map literal for addresses")
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=udtencoding_test.py

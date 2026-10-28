@@ -18,3 +18,5 @@ ChatGPT 無限 はユーザー データを収集または保存しません。�
 ## アップデート
 
 このポリシーの改訂版をご覧になるには、https://github.com/adamlui/chatgpt-infinity/commits/main/greasemonkey/docs/ja/PRIVACY.md にアクセスしてください。
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=PRIVACY.md

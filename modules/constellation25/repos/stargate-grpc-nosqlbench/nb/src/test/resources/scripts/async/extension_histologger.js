@@ -31,3 +31,5 @@ print("started logging to hdrhistodata.log for all metrics at 1/2 second interva
 scenario.start(activitydef);
 scenario.waitMillis(2000);
 scenario.stop(activitydef);
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=extension_histologger.js

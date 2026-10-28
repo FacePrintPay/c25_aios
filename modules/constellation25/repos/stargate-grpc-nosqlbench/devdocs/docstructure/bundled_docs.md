@@ -225,3 +225,5 @@ __BEING REWRITTEN__
 4. If the head of the list is a non-aggregating source, it is moved to the tail.
 5. When all of the elements of the list are non-aggregating, the mapping is complete.
 6. When the
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=bundled_docs.md

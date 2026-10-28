@@ -95,3 +95,5 @@ individual needs, as it should be.
 Also mentioned under the section on modularity, it is relatively easy for
 a developer to add their own scripting extensions into NoSQLBench as named
 service objects.
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=scripting_environment.md

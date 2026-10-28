@@ -30,3 +30,4 @@ scenario.waitMillis(2000);
 activities.erroring_activity.modulo="unparsable";
 scenario.awaitActivity("erroring_activity");
 print("awaited activity");
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=activityerror.js

@@ -31,3 +31,5 @@ print('phase_rate finished');
 print("phase_rate.phases.servicetime.meanRate = " + metrics.phase_rate.phases.servicetime.meanRate);
 print("value is expected to be 25000 +-1000");
 
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=phase_rate.js

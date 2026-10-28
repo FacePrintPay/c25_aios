@@ -477,3 +477,5 @@ class TestTransientReplicationRing(Tester):
                     gen_expected(range(11, 31))]
         self.check_replication(sessions, exactly=2)
         self.check_expected(sessions, expected)
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=transient_replication_ring_test.py

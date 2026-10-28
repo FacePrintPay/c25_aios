@@ -720,3 +720,5 @@ class ReplayData(namedtuple('ReplayData', ['idx_name', 'completed', 'offset', 'l
             offset=int(offset),
             log_name=re.sub('_cdc.idx', '.log', name)
         )
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=cdc_test.py

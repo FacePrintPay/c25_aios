@@ -115,3 +115,5 @@ import shared from '~/shared.js'
 // Procedural content: How do you use the feature?
 // Troubleshooting (if applicable): What do you do if the feature isn't working?
 ```
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=CONTENT-MODEL.md

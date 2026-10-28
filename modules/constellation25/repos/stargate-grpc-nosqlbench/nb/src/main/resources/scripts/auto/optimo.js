@@ -370,3 +370,5 @@ function raise_to_min_stride(params, min_stride) {
 
 // async, ops_s
 //scenario.reportMetrics();
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=optimo.js

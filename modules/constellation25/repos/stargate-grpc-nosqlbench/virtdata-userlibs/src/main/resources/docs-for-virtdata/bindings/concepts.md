@@ -98,3 +98,5 @@ the usage point. For example, in a JEE app, you may have a bindings template in
 the application scope, and a set of actual bindings within each request (thread
 scope).
 
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=concepts.md

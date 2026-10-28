@@ -74,3 +74,5 @@ class TestLargeColumn(Tester):
         # since Netty was instructed to use a heap allocator
         diff = int(afterStress) - int(beforeStress)
         assert diff < LARGE_COLUMN_SIZE
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=largecolumn_test.py

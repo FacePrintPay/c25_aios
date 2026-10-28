@@ -127,3 +127,5 @@ class TestThriftHSHA(Tester):
         cluster.start(no_wait=True)
         logger.debug("Waiting 10 seconds before we're done..")
         time.sleep(10)
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=thrift_hsha_test.py

@@ -526,3 +526,4 @@
 
 ## [0.1.1 - 1.0.0] - 2016-01--6
 * Initial release
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=CHANGELOG.md

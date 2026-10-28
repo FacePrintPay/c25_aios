@@ -118,3 +118,5 @@ not replace what is possible for direct scripting, but it does allow for many cu
 test scenarios without it. If you want to do more advanced scripting, please consult
 the scenario designers guide.
 
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=cli-scripting.md

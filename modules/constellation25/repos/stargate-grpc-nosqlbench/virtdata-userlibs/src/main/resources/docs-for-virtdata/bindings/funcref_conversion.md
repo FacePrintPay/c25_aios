@@ -275,3 +275,5 @@ Converts the input to the most obvious string representation with String.valueOf
 - java.lang.Object -> ToString() -> java.lang.String
 
 
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=funcref_conversion.md

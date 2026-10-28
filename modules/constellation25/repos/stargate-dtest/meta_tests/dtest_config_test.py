@@ -119,3 +119,5 @@ class DTestConfigTest(TestCase):
             '--use-off-heap-memtables': True
         })
         assert c.use_off_heap_memtables
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=dtest_config_test.py

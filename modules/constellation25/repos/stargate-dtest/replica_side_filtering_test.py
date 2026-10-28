@@ -556,3 +556,5 @@ class TestAllowFiltering(ReplicaSideFiltering):
     @since('4.0')
     def test_update_only_on_transient_replica(self):
         self._test_missed_update_with_transient_replicas(missed_by_transient=False)
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=replica_side_filtering_test.py

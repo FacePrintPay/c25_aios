@@ -41,3 +41,4 @@ Allows use of the BOBYQA optimizer in scripts.
 ## scriptingmetrics
 
 Allows you to create and append metrics within your scenario scripts
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=scripting_extensions.md

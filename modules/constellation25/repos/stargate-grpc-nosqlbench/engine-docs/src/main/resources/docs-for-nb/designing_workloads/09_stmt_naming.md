@@ -37,3 +37,5 @@ If you anticipate wanting to get metrics for a specific statement in
 addition to the other metrics, then you will want to adopt the habit of
 naming all your statements something basic and descriptive.
 
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=09_stmt_naming.md

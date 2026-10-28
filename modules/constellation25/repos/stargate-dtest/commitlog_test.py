@@ -625,3 +625,5 @@ class TestCommitLog(Tester):
         node.watch_log_for(expected_error, from_mark=mark)
         with pytest.raises((TimeoutError, NodeError)):
             node.wait_for_binary_interface(from_mark=mark, timeout=20)
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=commitlog_test.py

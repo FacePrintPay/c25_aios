@@ -10,3 +10,5 @@ Google_API_KEY: your-google-key
 Todoist_TOKEN: your-todoist-token
 Obsidian_API_KEY: your-obsidian-key
 Termux_API_KEY: your-termux-key
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=credentials.md

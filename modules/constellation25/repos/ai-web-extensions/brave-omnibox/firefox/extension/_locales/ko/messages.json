@@ -4,3 +4,5 @@
   "appDesc": { "message": "검색주소창에 @brave 를 입력하여 Brave AI 의 결과를 가져옵니다" },
   "prefix_ask": { "message": "질문하기" }
 }
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=messages.json

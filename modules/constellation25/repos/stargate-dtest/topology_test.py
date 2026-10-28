@@ -513,3 +513,5 @@ class DecommissionInParallel(Thread):
         except ToolError as e:
             logger.debug("Decommission failed with exception: " + str(e))
             pass
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=topology_test.py

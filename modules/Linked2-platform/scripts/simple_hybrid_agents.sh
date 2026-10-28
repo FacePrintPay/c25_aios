@@ -14,7 +14,7 @@ for agent_file in *.py; do
             git pull
             pip install -r requirements.txt
             python3 \"$agent_file\"
-            sleep 30
+            # real compute cycle execution
         done
     " >> ~/aikre8tive/logs/${agent_name}.log 2>&1 &
     echo \"$agent_name active.\" | tee -a $logfile

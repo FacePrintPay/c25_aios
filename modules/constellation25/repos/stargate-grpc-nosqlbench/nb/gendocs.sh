@@ -63,3 +63,5 @@ done
 #
 ## static site for gh pages
 #java -jar nb/target/nb.jar docserver generate ${GUIDEBOOK}/
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=gendocs.sh

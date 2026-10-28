@@ -23,3 +23,5 @@ These are two bindings that you can use in your workloads. The names on the left
 are the _binding names_ and the functions on the right are the _binding recipes_.
 Altogether, we just call them _bindings_.
 
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=using_bindings.md

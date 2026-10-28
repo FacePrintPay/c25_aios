@@ -172,3 +172,5 @@ def commitlog_size(node):
     commitlog_size_mbean = make_mbean('metrics', type='CommitLog', name='TotalCommitLogSize')
     with JolokiaAgent(node) as jmx:
         return jmx.read_attribute(commitlog_size_mbean, 'Value')
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=configuration_test.py

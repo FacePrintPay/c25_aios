@@ -37,3 +37,5 @@ Coral is well-tested with the following agent frameworks:
 
 [//]: # (### Become a Coral expert in 1 hour:)
 [//]: # (1. )
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=guide-list.md

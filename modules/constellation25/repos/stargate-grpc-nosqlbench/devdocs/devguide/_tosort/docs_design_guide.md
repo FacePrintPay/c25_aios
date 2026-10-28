@@ -88,3 +88,5 @@ When you want to block indent details, simply use the four space rule.
     formatted as an inline block with monospace rendering and a clearly different
     background.
 
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=docs_design_guide.md

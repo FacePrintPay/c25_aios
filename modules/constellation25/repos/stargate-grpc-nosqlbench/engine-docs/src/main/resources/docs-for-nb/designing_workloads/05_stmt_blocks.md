@@ -46,3 +46,5 @@ This shows a couple of important features of blocks. All blocks inherit defaults
 root document level. Any of these values that are defined at the base document level apply to all blocks contained in
 that document, unless specifically overridden within a given block.
 
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=05_stmt_blocks.md

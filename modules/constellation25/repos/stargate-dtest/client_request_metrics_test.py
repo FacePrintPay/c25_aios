@@ -793,3 +793,5 @@ def new_key():
     global last_key
     last_key += 1
     return last_key
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=client_request_metrics_test.py

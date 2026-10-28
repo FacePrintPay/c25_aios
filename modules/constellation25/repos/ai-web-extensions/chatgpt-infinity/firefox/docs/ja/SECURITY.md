@@ -16,3 +16,5 @@
 脆弱性を発見した場合は、[ドラフト セキュリティ アドバイザリ](https://github.com/adamlui/chatgpt-infinity/security/advisories/new)を開いてください。
 
 プルリクエストも歓迎しますが、安全上の理由から、公開する前に <adam@kudoai.com> にメールを送信し、返信を待ってください。
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=SECURITY.md

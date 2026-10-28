@@ -27,3 +27,5 @@ chrome.omnibox.onInputChanged.addListener((text, suggest) => {
 // Query Brave AI on omnibox query submitted
 chrome.omnibox.onInputEntered.addListener(query =>
     chrome.tabs.update({ url: `${braveURL}/search?q=${query}&summary=1` }))
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=service-worker.js

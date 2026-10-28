@@ -218,3 +218,5 @@ in such cases is undesirable. If the minimum session length is not
 specified, it is assumed to be 0, meaning that a report will always show
 on that channel.
 
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=commandline.md

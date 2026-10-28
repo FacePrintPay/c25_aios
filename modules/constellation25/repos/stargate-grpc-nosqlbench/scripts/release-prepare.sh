@@ -37,3 +37,5 @@ mvn --batch-mode --global-settings release.xml -Dusername=$GITHUB_ACCESS_TOKEN c
 echo "files after release:prepare..."
 pwd
 ls -l
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=release-prepare.sh

@@ -109,3 +109,5 @@ class TestSSTableSplit(Tester):
 
         sstables = node.get_sstables('keyspace1', '')
         assert len(sstables), 1 >= sstables
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=sstablesplit_test.py

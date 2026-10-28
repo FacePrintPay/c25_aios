@@ -486,3 +486,5 @@ class TestOfflineTools(Tester):
             ret = [sstable for sstable in allsstables if "tmp" not in sstable[50:]]
 
         return ret
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=offline_tools_test.py

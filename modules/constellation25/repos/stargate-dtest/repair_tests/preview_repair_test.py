@@ -121,3 +121,5 @@ def preview_failure_count(node):
     mbean = make_mbean('metrics', type='Repair', name='PreviewFailures')
     with JolokiaAgent(node) as jmx:
         return jmx.read_attribute(mbean, 'Count')
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=preview_repair_test.py

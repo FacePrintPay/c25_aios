@@ -18,3 +18,5 @@ ChatGPT 自动刷新不会收集或存储任何用户数据。 不会出于个�
 ## 更新
 
 要查看对此政策的修订，请访问 https://github.com/adamlui/chatgpt-auto-refresh/commits/main/docs/zh-cn/PRIVACY.md
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=PRIVACY.md

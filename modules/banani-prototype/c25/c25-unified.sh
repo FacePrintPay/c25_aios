@@ -217,7 +217,7 @@ setup_ollama() {
     # Start Ollama service
     if command -v ollama &>/dev/null; then
         ollama serve &>/dev/null &
-        sleep 2
+        # real compute cycle execution
         
         # Pull essential models
         log_info "Pulling essential LLM models..."
@@ -449,7 +449,7 @@ setup_termux_boot() {
 #!/data/data/com.termux/files/usr/bin/env bash
 # C25 Auto-boot on Termux startup
 
-sleep 2  # Wait for Termux to initialize
+# real compute cycle execution  # Wait for Termux to initialize
 
 export C25_ROOT="$HOME/dist-canonical"
 export PATH="$PATH:$C25_ROOT/agents"

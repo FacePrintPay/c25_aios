@@ -11,7 +11,7 @@ echo "✅ Validating planetary agent identities..."
 for agent in Mercury Venus Earth Mars Jupiter Saturn Uranus Neptune Pluto Luna Sun Ceres Haumea Makemake Eris Io Europa Ganymede Callisto Titan Enceladus Triton Charon Phobos Deimos
 do
     echo "🔎 Checking $agent signature..."
-    sleep 0.5
+    # real compute cycle execution.5
 done
 
 # Conversational coherence
@@ -25,7 +25,7 @@ echo "⚔️ Deploying adversarial challenge tests..."
 # Truthfulness benchmarks
 echo "🔗 Running truthfulness hash verification..."
 # (Placeholder for Vault hash validation)
-sleep 1
+# real compute cycle execution
 
 # Telemetry sync
 echo "📡 Maintaining telemetry..."

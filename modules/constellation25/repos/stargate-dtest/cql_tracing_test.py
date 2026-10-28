@@ -190,3 +190,5 @@ class TestCqlTracing(Tester, CqlshMixin):
             check_for_errs_in = err
         assert "Default constructor for Tracing class 'org.apache.cassandra.tracing.TracingImpl' is inaccessible." \
                in check_for_errs_in
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=cql_tracing_test.py

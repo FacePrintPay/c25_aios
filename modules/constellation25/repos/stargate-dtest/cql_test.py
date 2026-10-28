@@ -1810,3 +1810,5 @@ class TestLWTWithCQL(Tester):
         node1 = self.cluster.nodelist()[0]
         self.cluster.flush()
         assert_one(session, "UPDATE test SET v1 = 100 WHERE pk = 'test1' IF v2 = null;", [True])
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=cql_test.py

@@ -290,3 +290,5 @@ generally recommended, and will inform users if they try to set the alias
 in an unsafe way.
 
 
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=10_named_scenarios.md

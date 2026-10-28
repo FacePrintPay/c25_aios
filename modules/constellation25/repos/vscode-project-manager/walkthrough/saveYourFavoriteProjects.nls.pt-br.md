@@ -7,3 +7,4 @@ Você pode salvar a pasta ou workspace corrente como um **Projeto** a qualquer m
 A extensão irá sugerir o nome do projeto _automaticamente_, baseado no nome da pasta / workspace que você tem aberto.
 
 Uma vez salvo, ele estará disponível na **Paleta de Comandos** e na **Barra Lateral** exclusiva.
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=saveYourFavoriteProjects.nls.pt-br.md

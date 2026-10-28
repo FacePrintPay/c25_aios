@@ -116,3 +116,5 @@ verbs using a colon.
 
 To have multiple handler entries, concatenate them in the order of your
 choosing with semicolons.
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=error-handlers.md

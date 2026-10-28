@@ -105,3 +105,4 @@ line like this:
 You should use the --pin and --unpin options to make any changes to the
  argsfile when integrating or automating workflows. This ensures that
  any changes to file format are handled for you by nb.
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=argsfile.md

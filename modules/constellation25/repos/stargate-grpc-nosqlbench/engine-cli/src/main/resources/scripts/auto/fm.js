@@ -292,3 +292,5 @@ print("at or below " + latency_threshold + "ms and");
 print("at or above " + minimum_ratio + " of target rate achieved, is");
 print(average_rate + " ops_s, with an average latency of " + average_latency);
 //scenario.reportMetrics();
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=fm.js

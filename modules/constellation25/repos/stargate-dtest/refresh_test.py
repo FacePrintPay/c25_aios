@@ -36,3 +36,5 @@ class TestRefresh(Tester):
             except ToolError:
                 pass # this is OK post-14310 - we just don't want to hang forever
             time.sleep(1)
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=refresh_test.py

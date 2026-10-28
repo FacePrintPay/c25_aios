@@ -32,3 +32,5 @@ done
 echo "Unable to find any jar to link to nb.jar name.."
 exit 2
 
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=link-jar-name.sh

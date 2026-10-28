@@ -90,3 +90,5 @@ class UpdatingClusterMetadataWrapper(UpdatingMetadataWrapperBase):
             cls_name=self.__class__.__name__,
             cluster=repr(self._cluster),
             max_wait=self.max_schema_agreement_wait)
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=metadata_wrapper.py

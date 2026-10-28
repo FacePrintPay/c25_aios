@@ -118,3 +118,5 @@ class TestReadFailures(Tester):
         self._insert_tombstones(session, 600)
         exc = self._perform_cql_statement(session, "SELECT value FROM tombstonefailure")
         self._assert_error_code_map_exists_with_code(exc, 0x0001)
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=read_failures_test.py

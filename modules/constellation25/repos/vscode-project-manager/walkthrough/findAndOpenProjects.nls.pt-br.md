@@ -9,3 +9,4 @@ Os projetos podem ser filtrados por nome ou caminho.
 ### Paleta de Comando
 
 ![Listar](../images/project-manager-list-sort-by-name.png)
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=findAndOpenProjects.nls.pt-br.md

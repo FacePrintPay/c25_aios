@@ -111,3 +111,5 @@ of metrics recorded (count), minimum magnitude, a number of percentile measureme
 the format used is similar to that of the HDR logging, although instead of including the raw histogram data, common
 percentiles are recorded directly.
 
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=advanced_metrics.md

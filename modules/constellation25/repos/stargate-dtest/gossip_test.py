@@ -152,3 +152,5 @@ class TestGossip(Tester):
 
         # Start non-seeds in parallel
         self._start_nodes_in_parallel([node2, node4])
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=gossip_test.py

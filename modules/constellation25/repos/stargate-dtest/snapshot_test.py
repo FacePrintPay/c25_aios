@@ -537,3 +537,5 @@ def assert_directory_not_empty(tmp_commitlog, commitlog_dir):
     for tmp_commitlog_file in set(os.listdir(tmp_commitlog)):
         commitlog_dir_ret.discard(tmp_commitlog_file)
     assert len(commitlog_dir_ret) != 0
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=snapshot_test.py

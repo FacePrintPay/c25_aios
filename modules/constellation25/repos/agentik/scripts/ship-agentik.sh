@@ -135,3 +135,5 @@ say "Repo: https://github.com/${TARGET_REPO}"
 say "HEAD: $(git log -1 --oneline)"
 say "IMPORTANT: credential.helper MUST be:"
 say "  !gh auth git-credential"
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=ship-agentik.sh

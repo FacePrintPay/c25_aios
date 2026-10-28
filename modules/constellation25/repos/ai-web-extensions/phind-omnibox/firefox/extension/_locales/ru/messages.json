@@ -4,3 +4,5 @@
   "appDesc": { "message": "Введите @phind в адресной строке, чтобы получить результаты от Phind AI" },
   "prefix_ask": { "message": "Спросить" }
 }
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=messages.json

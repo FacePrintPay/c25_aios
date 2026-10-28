@@ -83,3 +83,4 @@
     "projectManager.configuration.confirmSwitchOnActiveWindow.description": "Определяет, должно ли расширение запрашивать подтверждение при открытии проектов в активном окне.",
     "projectManager.configuration.tags.description": "Указывает список тегов, которые вы можете использовать для организации ваших проектов."
 }
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=package.nls.ru.json

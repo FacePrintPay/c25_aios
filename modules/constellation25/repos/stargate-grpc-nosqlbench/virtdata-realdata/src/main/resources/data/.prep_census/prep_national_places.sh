@@ -8,3 +8,5 @@ mv census_places.csv ..
 rm 2016_Gaz_place_national.zip
 
 
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=prep_national_places.sh

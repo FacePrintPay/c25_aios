@@ -5,3 +5,5 @@ print('waiting 500 ms');
 activities.threadchange.threads=5;
 print("threads now " + activities.threadchange.threads);
 scenario.stop('threadchange');
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=threadchange.js

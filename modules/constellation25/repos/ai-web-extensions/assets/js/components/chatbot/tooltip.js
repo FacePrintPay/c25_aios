@@ -89,3 +89,5 @@ window.tooltip = { // requires dom.js + <app|config|env>
             rects.appDiv.right -( rects.btn.left + rects.btn.right )/2 - rects.tooltipDiv.width/2 }px`
     }
 };
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=tooltip.js

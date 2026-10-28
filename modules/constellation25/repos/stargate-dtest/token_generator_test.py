@@ -171,3 +171,5 @@ class TestTokenGenerator(Tester):
 
     def test_multi_dc_tokens_random(self):
         self._multi_dc_tokens(True)
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=token_generator_test.py

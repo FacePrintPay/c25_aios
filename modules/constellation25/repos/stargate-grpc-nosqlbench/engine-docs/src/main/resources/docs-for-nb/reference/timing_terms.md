@@ -46,3 +46,5 @@ perspective of a testing client, the _system_ includes the infrastructure as wel
 service time metrics in nosqlbench include any operational time that is external to the client, including transport
 latency.
 
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=timing_terms.md

@@ -51,3 +51,5 @@ npm run dev
 Cygel White · [@MrGGTP](https://github.com/FacePrintPay) · [Kre8tive Konceptz LTD](https://kre8tive-konceptz-qnr8yyq.gamma.site)
 
 Part of the [Constellation-25](https://github.com/Constillation25/constellation25) sovereign AI ecosystem.
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

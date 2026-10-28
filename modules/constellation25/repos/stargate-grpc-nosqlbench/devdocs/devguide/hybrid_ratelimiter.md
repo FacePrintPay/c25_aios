@@ -242,3 +242,5 @@ Strategies for handling this should be considered:
 3) Add internal micro-batching at the consumer interface, such that
    contention cost is lower in general.
 4) Partition the rate limiter into multiple slices.
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=hybrid_ratelimiter.md

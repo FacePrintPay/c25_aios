@@ -199,3 +199,5 @@ class TestHintedHandoff(Tester):
         time.sleep(5)
         for x in range(0, 100):
             query_c1c2(session, x, ConsistencyLevel.ONE)
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=hintedhandoff_test.py

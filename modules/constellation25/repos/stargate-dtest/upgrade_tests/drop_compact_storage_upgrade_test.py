@@ -159,3 +159,5 @@ class TestDropCompactStorage(Tester):
         session.execute("SELECT * FROM drop_compact_storage_test.test")
         session.execute("ALTER TABLE drop_compact_storage_test.test DROP COMPACT STORAGE")
         session.execute("SELECT * FROM drop_compact_storage_test.test")
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=drop_compact_storage_upgrade_test.py

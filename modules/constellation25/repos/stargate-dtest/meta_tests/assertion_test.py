@@ -113,3 +113,5 @@ class TestAssertionMethods(TestCase):
     def test_almost_equal_expect_failure(self):
         with pytest.raises(AssertionError):
             assert_almost_equal(1, 1.3, error=.1)
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=assertion_test.py

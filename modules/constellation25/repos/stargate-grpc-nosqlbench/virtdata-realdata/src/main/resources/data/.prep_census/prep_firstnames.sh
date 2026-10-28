@@ -17,3 +17,5 @@ printf "%s\n" 'Name,Weight,CumulativeWeight' > female_firstnames.csv
 cat dist.female.first >> female_firstnames.csv
 mv female_firstnames.csv ..
 
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=prep_firstnames.sh

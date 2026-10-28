@@ -142,3 +142,5 @@ class Testget_rate_limited_function(TestCase):
         sleep(.5)
         self.rate_limited_func()
         self.mock_func.assert_has_calls([call(), call()])
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=funcutils_test.py

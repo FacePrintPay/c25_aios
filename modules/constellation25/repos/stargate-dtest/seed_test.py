@@ -92,3 +92,5 @@ class TestGossiper(Tester):
         # Start seed, ensure node2 joins before it exits shadow round.
         node1.start(wait_for_binary_proto=120)
         self.assert_log_had_msg(node2, 'Starting listening for CQL clients', timeout=60)
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=seed_test.py

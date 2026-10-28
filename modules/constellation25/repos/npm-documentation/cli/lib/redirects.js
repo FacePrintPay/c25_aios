@@ -61,3 +61,5 @@ module.exports = {
   'about-pgp-signatures-for-packages-in-the-public-registry': () => ['/about-registry-signatures'],
   'verifying-the-pgp-signature-for-a-package-from-the-npm-public-registry': () => ['/verifying-registry-signatures'],
 }
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=redirects.js

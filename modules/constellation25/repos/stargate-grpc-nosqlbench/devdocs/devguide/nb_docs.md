@@ -35,3 +35,5 @@ rendering code which is responsible for this.
 The doc system in NoSQLBench is a core element, but it is not really great
 yet nor is it done. Any help on improving it is appreciated, in any form.
 
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=nb_docs.md

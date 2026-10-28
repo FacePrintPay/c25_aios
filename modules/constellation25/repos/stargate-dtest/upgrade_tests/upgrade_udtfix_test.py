@@ -161,3 +161,5 @@ for path in build_upgrade_pairs():
     if not upgrade_applies_to_env:
         add_skip(cls, 'test not applicable to env.')
     globals()[gen_class_name] = cls
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=upgrade_udtfix_test.py

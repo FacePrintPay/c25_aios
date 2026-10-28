@@ -116,3 +116,5 @@ a statement are more like a menu for the statement. If the statement uses those 
 the recipes will be used to construct data when that statement is selected for a specific cycle. The cycle number both
 selects the statement (via the op sequence) and also provides the input value at the left side of the binding functions.
 
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=02_data_bindings.md

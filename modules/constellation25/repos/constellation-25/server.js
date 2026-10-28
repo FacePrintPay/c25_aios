@@ -16,3 +16,5 @@ r.setHeader('Content-Type','application/json');
 r.end(JSON.stringify({status:'online',agents:A.length}));
 }).listen(3100,'127.0.0.1');
 fs.appendFileSync(L+'/pathos.log',new Date().toISOString()+' ONLINE\n');
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=server.js

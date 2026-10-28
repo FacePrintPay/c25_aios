@@ -30,3 +30,5 @@ Return a pseudo-randomly sampled last name from the last US census data on last 
   - *ex:* `LastNames('map')` - *select over the last names by probability as input varies from 1L to Long.MAX_VALUE*
 
 
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=funcref_premade.md

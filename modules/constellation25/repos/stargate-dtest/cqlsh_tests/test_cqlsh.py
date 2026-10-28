@@ -2712,3 +2712,5 @@ class TestCqlshUnicode(Tester, CqlshMixin):
                                    cmds="""insert into ks.test JSON '{ "key" : 1, "v" : "FA Cup 2011–09 ϑΉװڜ" }'""")
         output, _, _ = self.run_cqlsh(self.node1, "select * from ks.test")
         assert 'FA Cup 2011–09 ϑΉװڜ' in output, "Cannot find inserted data"
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=test_cqlsh.py

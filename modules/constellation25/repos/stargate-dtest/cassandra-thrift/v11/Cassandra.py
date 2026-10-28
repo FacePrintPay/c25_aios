@@ -8094,3 +8094,5 @@ class set_cql_version_result:
 
   def __ne__(self, other):
     return not (self == other)
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=Cassandra.py

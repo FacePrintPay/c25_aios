@@ -15,3 +15,5 @@
 यदि आपको कोई भेद्यता मिलती है, तो कृपया एक [मसौदा सुरक्षा सलाहकार](https://github.com/KudoAI/googlegpt/security/advisories/new) खोलें।
 
 पुल अनुरोधों का भी स्वागत है, लेकिन सुरक्षा कारणों से, <security@kudoai.com> पर एक ईमेल भेजें और इसे सार्वजनिक करने से पहले प्रतिक्रिया की प्रतीक्षा करें।
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=SECURITY.md

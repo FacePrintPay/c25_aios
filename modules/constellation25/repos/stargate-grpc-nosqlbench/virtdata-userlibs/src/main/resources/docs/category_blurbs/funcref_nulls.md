@@ -11,3 +11,5 @@ If you need to mark a field to be undefined, but _not set to null_, then use the
 VALUE.UNSET, which is a sigil constant within the VirtData runtime. These functions are correctly interpreted by
 conformant drivers like the SQL driver so that they will avoid inject the named field into an operation if it has this
 special value.
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=funcref_nulls.md

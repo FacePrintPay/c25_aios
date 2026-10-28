@@ -531,3 +531,5 @@ class DTestSetup(object):
         version that may not be compatible with the existing configuration options
         """
         self.init_default_config()
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=dtest_setup.py

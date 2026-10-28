@@ -17,3 +17,5 @@ def run_cqlsh_safe(node, cmds, cqlsh_options=None, expect_error=True):
     except ToolError as e:
         ret = namedtuple('Subprocess_Return', 'stdout stderr rc')
         return ret(stdout=e.stdout, stderr=e.stderr, rc=e.exit_status)
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=util.py

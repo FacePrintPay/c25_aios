@@ -608,3 +608,5 @@ class TestReplaceAddress(BaseReplaceAddressTest):
             logger.debug("Deleting {}".format(data_dir))
             rmtree(data_dir)
         rmtree(commitlog_dir)
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=replace_address_test.py

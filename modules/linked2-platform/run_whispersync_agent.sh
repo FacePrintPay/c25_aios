@@ -10,7 +10,7 @@ npm install
 echo "📜 [3/7] Creating WhisperSync fallback script..."
 cat > whisper_sync.py <<'PYEOF'
 def transcribe_and_parse():
-    return input("🎙️ Whisper (simulated): ")
+:
 PYEOF
 
 echo "🧠 [4/7] Creating BuildTraces agent..."

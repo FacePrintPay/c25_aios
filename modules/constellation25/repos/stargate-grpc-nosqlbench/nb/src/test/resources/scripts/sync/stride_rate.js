@@ -31,3 +31,5 @@ print('stride_rate finished');
 
 print("metrics.stride_rate.strides.servicetime.meanRate = " + metrics.stride_rate.strides.servicetime.meanRate);
 
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=stride_rate.js

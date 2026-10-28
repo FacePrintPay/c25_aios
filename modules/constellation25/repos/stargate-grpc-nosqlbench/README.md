@@ -109,3 +109,5 @@ available, but more work is needed to support them fully. Here is what is suppor
    <td>This site (soon to be) deployed by Netlify!</td>
   </tr>
 </table>
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

@@ -27,3 +27,5 @@ chrome.omnibox.onInputChanged.addListener((text, suggest) => {
 // Query Perplexity on omnibox query submitted
 chrome.omnibox.onInputEntered.addListener(query =>
     chrome.tabs.update({ url: `${perplexityURL}/search/new?q=${query}` }))
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=service-worker.js

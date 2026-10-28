@@ -40,3 +40,5 @@ The recommended reading for this is:
 For advanced scenario designs, iterative testing models, or analysis methods, you can use
 ECMAScript to control the scenario from start to finish. This is an advanced feature that is not recommended for
 first-time users. A guide for scenario developers will be released in increments.
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=04_next_steps.md

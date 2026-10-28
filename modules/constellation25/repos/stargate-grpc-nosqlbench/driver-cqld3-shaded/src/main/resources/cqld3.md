@@ -16,3 +16,5 @@ which are both removed here.
 Once the 4.+ driver is ready and proven out (cqld4), both the cql and the
 cqlv3 will be gently deprecated, but they will remain in the
 NoSQLBench project until they are no longer needed.
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=cqld3.md

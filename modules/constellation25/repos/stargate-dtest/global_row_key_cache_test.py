@@ -154,3 +154,5 @@ class TestGlobalRowKeyCache(Tester):
                 expected_value += validation_round + 1
 
             assert expected_value == row.v2
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=global_row_key_cache_test.py

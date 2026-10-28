@@ -4,3 +4,5 @@
   "appDesc": { "message": "Írja be a @you parancsot a címsávba, hogy eredményeket kapjon a You.com AI-tól" },
   "prefix_ask": { "message": "Kérdés" }
 }
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=messages.json

@@ -240,3 +240,5 @@ report. If it is time to report, we mark the time in lastUpdate.
 
 This is all there is to making an activity react to real-time changes in the activity definition.
 
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=annotated_diag.md

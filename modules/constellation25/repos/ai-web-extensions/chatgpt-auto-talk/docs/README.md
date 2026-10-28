@@ -159,3 +159,5 @@ For even more epic ChatGPT apps, go here: https://github.com/adamlui/ai-web-exte
 
 <a href="https://github.com/adamlui/userscripts">**More userscripts**</a> / 
 <a href="#top">Back to top ↑</a>
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

@@ -85,3 +85,5 @@ contains them all in one single file.
 A consistent naming scheme is prescribed for all modules within
 nosqlbench, as described in [MODULES](../../MODULES.md)
 
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=project_structure.md

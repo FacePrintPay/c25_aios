@@ -255,3 +255,5 @@ pattern `STATEMENT PARAMETER: <statement name>: ` included in the log
 line, so that the user may verify applied statement settings. Further, an
 explanation for what this parameter does to the specific statement *
 should* be included in a following log line.
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=driver_standards.md

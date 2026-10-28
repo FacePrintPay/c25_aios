@@ -49,3 +49,5 @@ An agent definition is comprised of:
 
 ## Coral connection url
 - When using orchestration, an extra environment variable (`CORAL_CONNECTION_URL`) is automatically injected, to provide the agent with the correct SSE url for connecting to Coral. This is the same with executable runtime and the docker runtime.
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=orchestration-registry.md

@@ -56,3 +56,5 @@ environment or tooling available:
 
 See the command line reference for details on how to route your metrics to
 a metrics collector or format of your preference.
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=02_example_results.md

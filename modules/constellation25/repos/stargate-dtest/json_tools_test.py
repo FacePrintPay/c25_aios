@@ -105,3 +105,5 @@ class TestJson(Tester):
         assert_lists_equal_ignoring_order(rows_to_list(res), [['frodo', 1985, 'male', 'pass@', 'CA'],
                                                               ['sam', 1980, 'male', '@pass', 'NY'],
                                                               ['gandalf', 1955, 'male', 'p@$$', 'WA']])
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=json_tools_test.py

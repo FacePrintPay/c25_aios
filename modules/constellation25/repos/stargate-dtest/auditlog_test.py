@@ -137,3 +137,5 @@ mv $1 %s
         st = os.stat(move_script)
         os.chmod(move_script, st.st_mode | stat.S_IEXEC)
         return (moved_log_dir, move_script)
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=auditlog_test.py

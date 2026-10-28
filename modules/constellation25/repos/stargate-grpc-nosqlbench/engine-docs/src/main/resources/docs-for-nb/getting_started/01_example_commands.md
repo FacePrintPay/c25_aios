@@ -194,3 +194,5 @@ see `Logging to logs/scenario_20190812_154431_028.log`.
 By default nosqlbench records the metrics from the run in this file, we
 will go into detail about these metrics in the next section Viewing
 Results.
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=01_example_commands.md

@@ -67,3 +67,5 @@ be adopted. The maintainers are leaning towards the
 [Git Flow](https://nvie.com/posts/a-successful-git-branching-model/)
 model. A stricter releas and branching model *will* be imposed as part of the next
 major release.
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=contributing.md

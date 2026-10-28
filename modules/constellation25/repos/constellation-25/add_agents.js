@@ -10,3 +10,5 @@ const missing = [
   {id:25,name:'Quaoar',role:'Zero-Trust Security',status:'idle'},
 ];
 console.log(JSON.stringify(missing, null, 2));
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=add_agents.js

@@ -43,3 +43,5 @@ class TestRangeGhosts(Tester):
 
         res = list(session.execute("SELECT * FROM cf LIMIT 10000"))
         assert_length_equal(res, rows / 2)
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=range_ghost_test.py

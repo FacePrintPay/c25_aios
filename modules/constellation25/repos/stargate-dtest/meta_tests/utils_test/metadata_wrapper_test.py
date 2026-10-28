@@ -225,3 +225,5 @@ class UpdatingClusterMetadataWrapperTest(TestCase):
                 self.max_schema_agreement_wait_sentinel
             )
         )
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=metadata_wrapper_test.py

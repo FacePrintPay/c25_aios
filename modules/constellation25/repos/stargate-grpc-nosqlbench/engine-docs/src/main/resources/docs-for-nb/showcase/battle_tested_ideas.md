@@ -74,3 +74,5 @@ script is automatically created for the user, and the user never knows it
 is there. If the user has advanced testing requirements, then they may
 take advantage of the scripting capability at such time. When the script
 exits, *AND* all activities are complete, then the scenario is complete.
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=battle_tested_ideas.md

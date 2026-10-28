@@ -30,3 +30,5 @@ User Device
 3. SHA256 hash generated (device-only, never transmitted raw)
 4. JWT issued → appearance session opened
 5. Court clerk receives verified attendance confirmation
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=ARCHITECTURE.md

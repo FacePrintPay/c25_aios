@@ -23,3 +23,5 @@ const filePaths = chatbots.map(
 // OPEN files
 spawn('code', ['-r', repoRoot, ...filePaths], { stdio: 'inherit' })
     .on('error', err => console.error(`${br}Failed to open VS Code: ${err.message}${nc}`))
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=chatbots.js

@@ -18,3 +18,5 @@ ChatGPT Auto Refresh does not collect nor store any user data. No information is
 ## Updates
 
 To view revisions to this policy, visit https://github.com/adamlui/chatgpt-auto-refresh/commits/main/docs/PRIVACY.md
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=PRIVACY.md

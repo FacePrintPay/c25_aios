@@ -24,3 +24,5 @@ other tools.
 
 The pages in this section all speak to a selection of advanced
 capabilities that are unique to NoSQLBench.
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=index.md

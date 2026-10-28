@@ -14,3 +14,5 @@ if [[ "${last_release_commit_hash}" = "${GITHUB_SHA}" ]]; then
      echo "Skipping for $GIT_RELEASE_BOT_NAME commit"
      exit 1
 fi
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=avoid-release-loop.sh

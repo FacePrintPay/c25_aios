@@ -12,3 +12,5 @@ default values.
 If you are not a developer, and you have come up with a workload that
 you'd like to make part of the standard NoSQLBench distribution, you can
 add it to an issue on the main issue tracker.
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=adding_scenarios.md

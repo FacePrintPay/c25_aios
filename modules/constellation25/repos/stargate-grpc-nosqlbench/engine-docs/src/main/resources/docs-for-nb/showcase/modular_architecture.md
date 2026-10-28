@@ -25,3 +25,5 @@ others to help us build NoSQLBench modules and extensions, we can help
 more users in the NoSQL community at large.
 
 
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=modular_architecture.md

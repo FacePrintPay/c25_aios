@@ -67,3 +67,5 @@ def advance_to_next_cl_segment(session, commitlog_dir,
         )
 
     logger.debug('present commitlog segments: {}'.format(_files_in(commitlog_dir)))
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=hacks.py

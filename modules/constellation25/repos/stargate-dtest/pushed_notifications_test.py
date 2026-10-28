@@ -478,3 +478,5 @@ class TestVariousNotifications(Tester):
                        node3.grep_log(failure_msg, from_mark=mark3))
 
             assert failure == "Cannot find tombstone failure threshold error in log after range_request_timeout_query"
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=pushed_notifications_test.py

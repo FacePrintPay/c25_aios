@@ -41,3 +41,5 @@ All runtime packaging and bundling is done in the `nb` module. It produces a Lin
   bundled modules together, then use the `nb` module as your classpath module.
 
 
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=MODULES.md

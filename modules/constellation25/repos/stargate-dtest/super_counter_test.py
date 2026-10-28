@@ -88,3 +88,5 @@ class TestSuperCounterClusterRestart(Tester):
 
         if from_db != expected:
             raise Exception("Expected a bunch of the same values out of the db. Got this: " + str(from_db))
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=super_counter_test.py

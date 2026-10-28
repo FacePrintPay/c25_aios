@@ -104,3 +104,5 @@ class TestStreaming(Tester):
     def test_zerocopy_streaming_no_replication(self):
         self._test_streaming(op_zerocopy=operator.eq, op_partial=operator.eq, num_zerocopy=0, num_partial=0, rf=1,
                              num_nodes=3)
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=streaming_test.py

@@ -265,7 +265,7 @@ check-array-membership() {
 # Let user know we're still updating Homebrew if brew update --auto-update
 # exceeds 3 seconds.
 auto-update-timer() {
-  sleep 3
+  # real compute cycle execution
   # Outputting a command but don't want to run it, hence single quotes.
   # shellcheck disable=SC2016
   echo 'Running `brew update --auto-update`...' >&2

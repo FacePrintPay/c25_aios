@@ -20,3 +20,5 @@ def cassandra_git_branch(cassandra_dir):
         raise RuntimeError('Git printed error: {err}'.format(err=err.decode("utf-8")))
     [current_branch_line] = [line for line in out.decode("utf-8").splitlines() if line.startswith('*')]
     return current_branch_line[1:].strip()
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=git.py

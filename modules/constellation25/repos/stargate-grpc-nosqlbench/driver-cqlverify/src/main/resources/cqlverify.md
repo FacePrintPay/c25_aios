@@ -194,3 +194,5 @@ The cqlverify activity type adds some verification-specific metrics:
 - alias.unverifiedvalues - A counter for how many field values were
   unverified
 
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=cqlverify.md

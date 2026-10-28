@@ -100,3 +100,5 @@ memory you have.
 
 Internally, the Sync and Async modes have different code paths. It is
 possible for an activity type to support one or both of these.
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=advanced_testing.md

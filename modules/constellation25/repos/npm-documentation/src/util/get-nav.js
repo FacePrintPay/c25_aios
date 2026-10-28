@@ -279,3 +279,5 @@ export const isActiveUrl = (currentPath, linkPath) => {
   const linkItem = getItem(linkPath)
   return linkItem ? isActiveItem(currentPath, linkItem) : false
 }
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=get-nav.js

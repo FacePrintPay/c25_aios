@@ -97,3 +97,5 @@ app.listen(PORT, () => {
   console.log(`   Frontend: http://localhost:${PORT}/`);
   console.log(`   API: http://localhost:${PORT}/api/health`);
 });
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=server.js
