@@ -1,8 +1,0 @@
-{
-  "appName": { "message": "ಚಾಟ್‌ಜಿಪಿಟಿ ಓಮ್ನಿಬಾಕ್ಸ್" },
-  "appAuthor": { "message": "ಆಡಮ್ ಲುಯಿ" },
-  "appDesc": { "message": "DeepSeek ಯಿಂದ ಉತ್ತರಗಳನ್ನು ಪಡೆಯಲು ವಿಳಾಸ ಪಟ್ಟಿಯಲ್ಲಿ @deepseek ಎಂದು ಟೈಪ್ ಮಾಡಿ" },
-  "prefix_ask": { "message": "ಕೇಳಿ" }
-}
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=messages.json

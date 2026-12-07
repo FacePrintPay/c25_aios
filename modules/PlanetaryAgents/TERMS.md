@@ -1,1 +1,0 @@
-# Sovereign Terms of Service

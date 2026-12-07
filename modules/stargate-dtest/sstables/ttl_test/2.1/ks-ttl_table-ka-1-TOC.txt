@@ -1,8 +1,0 @@
-Digest.sha1
-Filter.db
-CompressionInfo.db
-Index.db
-Summary.db
-Statistics.db
-Data.db
-TOC.txt

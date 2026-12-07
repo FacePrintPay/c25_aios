@@ -1,8 +1,0 @@
-{
-  "SHIFT": ["ShiftLeft", "ShiftLeft", "ShiftRight"],
-  "CONTROL": ["ControlLeft", "ControlLeft", "ControlRight"],
-  "MOD1": ["AltLeft", "AltLeft", "AltRight"],
-  "META": ["MetaLeft", "MetaLeft", "MetaRight"]
-}
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=gtk_modifier_bit_mapping.json

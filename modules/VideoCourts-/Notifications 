@@ -1,3 +1,0 @@
-GET    /api/v1/notifications            // Get user notifications
-POST   /api/v1/notifications/mark-read  // Mark as read
-POST   /api/v1/notifications/send       // Send notification

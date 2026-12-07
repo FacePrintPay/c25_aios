@@ -1,8 +1,0 @@
-# block mutation verb
-RULE disable mutations
-CLASS org.apache.cassandra.db.ReadRepairVerbHandler
-METHOD doVerb
-AT ENTRY
-IF true
-DO return;
-ENDRULE

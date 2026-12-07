@@ -1,1 +1,0 @@
-print('Agent Sun operational')

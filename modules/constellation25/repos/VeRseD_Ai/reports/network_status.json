@@ -1,9 +1,0 @@
-{
-  "time": "2025-09-27T11:17:33",
-  "checks": {
-    "https://1.1.1.1": "ERR:HTTP Error 403: Forbidden",
-    "https://www.google.com": 200,
-    "https://httpbin.org/ip": 200
-  }
-}
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=network_status.json

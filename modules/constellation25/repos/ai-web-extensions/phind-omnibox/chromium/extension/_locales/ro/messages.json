@@ -1,8 +1,0 @@
-{
-  "appName": { "message": "Phind Omnibox" },
-  "appAuthor": { "message": "Adam Lui" },
-  "appDesc": { "message": "Tastați @phind în bara de adrese pentru a obține rezultate de la Phind AI" },
-  "prefix_ask": { "message": "Întrebaţi" }
-}
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=messages.json

@@ -1,5 +1,0 @@
-import secrets; print(secrets.token_urlsafe(64))
-import secrets; print(secrets.token_urlsafe(64))
-import secrets; print(secrets.token_urlsafe(64))
-import secrets; print(secrets.token_urlsafe(64))
-import secrets; print(secrets.token_urlsafe(64))
