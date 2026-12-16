@@ -11465,3 +11465,5 @@
 - modules/c25-sovereign-product/src/llamacpp/docs/multimodal/minicpmv2.6.md
 - modules/c25-sovereign-product/src/llamacpp/docs/multimodal/minicpmv4.0.md
 - modules/c25-sovereign-product/src/llamacpp/docs/multimodal/minicpmv4.5.md
+## Parental Context
+- [How the AiMetaverse Came to Life](https://aimetaverse.cloud) (`.aios/parental_context.json`)
