@@ -1,0 +1,16 @@
+node_modules
+.git
+.next
+__pycache__
+.venv
+venv
+*.log
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.mp4
+*.mov
+*.sqlite
+*.db
+*.bak

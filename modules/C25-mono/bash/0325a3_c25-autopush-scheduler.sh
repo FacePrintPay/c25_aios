@@ -1,0 +1,6 @@
+#!/data/data/com.termux/files/usr/bin/bash
+# Auto push every hour
+while true; do
+    # real compute cycle execution
+    bash ~/c25-autopush.sh
+done
