@@ -1,0 +1,25 @@
+{
+  "repo": "FacePrintPay/c25_aios",
+  "stack": [
+    ".java(9880)",
+    ".sh(5028)",
+    ".json(3271)",
+    ".png(2477)"
+  ],
+  "what_it_does": "modules/.agent-engine/engine.sh",
+  "file_count": 34450,
+  "gh_pages_url": "https://faceprintpay.github.io/c25_aios/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25_aios/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/.c25/modules/innerview/docs/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/1111/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/2026-03-20_19.48/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/2026-03-29_15.49/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/22971520-65a0-4178-8759-4d187cbe12b0/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/7db57be9-902b-443b-9d9d-e73f93d2dbc6/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/AI/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/AI/contributing.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/AI/implementation.md"
+  ],
+  "synced_at": "2026-12-21T21:22:44.465621"
+}
